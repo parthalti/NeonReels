@@ -1,0 +1,27 @@
+PASS art width: art=816 code=816.0
+PASS art height: art=624 code=624.0
+PASS window count: art=3 code=3
+PASS window 1 left: art=229 code=229.0
+PASS window 1 top: art=246 code=246.0
+PASS window 1 width: art=108 code=108.0
+PASS window 1 height: art=210 code=210.0
+PASS window 2 left: art=359 code=359.0
+PASS window 2 top: art=246 code=246.0
+PASS window 2 width: art=108 code=108.0
+PASS window 2 height: art=210 code=210.0
+PASS window 3 left: art=489 code=489.0
+PASS window 3 top: art=246 code=246.0
+PASS window 3 width: art=108 code=108.0
+PASS window 3 height: art=210 code=210.0
+PASS lever left: art=673 code=673.0
+PASS lever top: art=296 code=296.0
+PASS lever width: art=92 code=92.0
+PASS lever height: art=270 code=270.0
+PASS symbol1 size: art=True code=True
+PASS symbol2 size: art=True code=True
+PASS symbol3 size: art=True code=True
+PASS symbol4 size: art=True code=True
+PASS machine5 left: art=229 code=229.0
+PASS machine5 right: art=597 code=597.0
+
+ALL LAYOUT CHECKS PASSED

@@ -1,0 +1,62 @@
+ProcessModel: Default    DomainUsage: Single
+Execution Runtime: mono-4.0
+***** NeonReels.Tests.NeonReelsLayoutTests.CanvasScalerMatchFitsReferenceBox(1920.0f,1080.0f,1.0f)
+***** NeonReels.Tests.NeonReelsLayoutTests.CanvasScalerMatchFitsReferenceBox(2560.0f,1080.0f,1.0f)
+***** NeonReels.Tests.NeonReelsLayoutTests.CanvasScalerMatchFitsReferenceBox(1080.0f,1920.0f,0.0f)
+***** NeonReels.Tests.NeonReelsLayoutTests.CanvasScalerMatchFitsReferenceBox(800.0f,600.0f,1.0f)
+***** NeonReels.Tests.NeonReelsLayoutTests.CanvasScalerMatchFitsReferenceBox(1000.0f,1080.0f,1.0f)
+***** NeonReels.Tests.NeonReelsLayoutTests.CanvasScalerMatchFitsReferenceBox(900.0f,1080.0f,0.0f)
+***** NeonReels.Tests.NeonReelsLayoutTests.LeverPlacementMatchesArt
+***** NeonReels.Tests.NeonReelsLayoutTests.PaylineSpansAllThreeWindows
+***** NeonReels.Tests.NeonReelsLayoutTests.ReelCentresMatchMeasuredWindows
+***** NeonReels.Tests.NeonReelsLayoutTests.ReelsAreEvenlySpaced
+***** NeonReels.Tests.NeonReelsLayoutTests.SymbolFitsInsideWindowWidth
+***** NeonReels.Tests.NeonReelsLayoutTests.WholeLayoutFitsInsideReferenceCanvas
+***** NeonReels.Tests.NeonReelsLayoutTests.ZeroSizedScreenDoesNotThrowOrProduceNaN
+***** NeonReels.Tests.ReelStripTests.CenterIndexRoundsToNearest
+***** NeonReels.Tests.ReelStripTests.ContentMovesDownwardAsPositionIncreases
+***** NeonReels.Tests.ReelStripTests.EaseOutBackHitsEndpointsAndStaysSane
+***** NeonReels.Tests.ReelStripTests.FillerIsDeterministicForSeedAndIndex
+***** NeonReels.Tests.ReelStripTests.FillerStaysInsideEnumRange
+***** NeonReels.Tests.ReelStripTests.FillerUsesAllFourSymbols
+***** NeonReels.Tests.ReelStripTests.LocateSplitsPositionIntoIndexAndFraction
+***** NeonReels.Tests.ReelStripTests.PinnedSymbolOverridesFillerAndClearRestoresIt
+***** NeonReels.Tests.ReelStripTests.SimulatedStopAlwaysLandsOnPinnedSymbolAtCentre
+***** NeonReels.Tests.ReelStripTests.SlotYIsContinuousAcrossAWrap
+***** NeonReels.Tests.ReelStripTests.StopTargetIsBetweenThreeAndFourCellsAhead
+***** NeonReels.Tests.ReelStripTests.StopTargetIsNotYetVisibleWhenPinned
+***** NeonReels.Tests.SequenceSymbolRandomTests.NullSequenceIsRejected
+***** NeonReels.Tests.SequenceSymbolRandomTests.ReturnsValuesInOrderThenThrows
+***** NeonReels.Tests.SlotGameModelTests.CannotSpinBelowTenPoints(0)
+***** NeonReels.Tests.SlotGameModelTests.CannotSpinBelowTenPoints(5)
+***** NeonReels.Tests.SlotGameModelTests.CannotSpinBelowTenPoints(9)
+***** NeonReels.Tests.SlotGameModelTests.ConsecutiveSpinsDeductCumulatively
+***** NeonReels.Tests.SlotGameModelTests.ExactlyTenPointsAllowsOneSpinThenZero
+***** NeonReels.Tests.SlotGameModelTests.ExhaustiveAll64Outcomes_WinOnlyWhenAllThreeEqual_ScoreIsExact
+***** NeonReels.Tests.SlotGameModelTests.FailingRandomSourceLeavesStateUntouched
+***** NeonReels.Tests.SlotGameModelTests.LastResultIsRecorded
+***** NeonReels.Tests.SlotGameModelTests.NegativeStartingScoreIsClampedToZero
+***** NeonReels.Tests.SlotGameModelTests.NonMatchingSymbolsAwardNothing
+***** NeonReels.Tests.SlotGameModelTests.NullRandomIsRejected
+***** NeonReels.Tests.SlotGameModelTests.PlayingTenLosingSpinsExhaustsPointsAndNeverGoesNegative
+***** NeonReels.Tests.SlotGameModelTests.RefusedSpinDoesNotConsumeRandomSymbols
+***** NeonReels.Tests.SlotGameModelTests.ResetAfterRunningOutOfPointsAllowsPlayingAgain
+***** NeonReels.Tests.SlotGameModelTests.ResetAlwaysGoesTo100EvenIfConstructedWithAnotherScore
+***** NeonReels.Tests.SlotGameModelTests.ResetRestores100PointsAndClearsStatistics
+***** NeonReels.Tests.SlotGameModelTests.ScoreCanLandBetweenZeroAndNine_WhenBarPayoutsLeaveRemainder
+***** NeonReels.Tests.SlotGameModelTests.Simulation_ScoreAccountingIsExactAndNeverNegative
+***** NeonReels.Tests.SlotGameModelTests.SpinCostIsTen
+***** NeonReels.Tests.SlotGameModelTests.SpinCostsTenPointsAndCountsTheSpin
+***** NeonReels.Tests.SlotGameModelTests.StartsWith100Points
+***** NeonReels.Tests.SlotGameModelTests.SymbolCountMatchesEnum
+***** NeonReels.Tests.SlotGameModelTests.SymbolSpriteIndexOrderIsStable
+***** NeonReels.Tests.SlotGameModelTests.TheoreticalReturnToPlayerIsDocumented
+***** NeonReels.Tests.SlotGameModelTests.ThreeMatchingSymbolsPayTheTableAmount(Seven,100)
+***** NeonReels.Tests.SlotGameModelTests.ThreeMatchingSymbolsPayTheTableAmount(Cherries,60)
+***** NeonReels.Tests.SlotGameModelTests.ThreeMatchingSymbolsPayTheTableAmount(Bell,40)
+***** NeonReels.Tests.SlotGameModelTests.ThreeMatchingSymbolsPayTheTableAmount(Bar,25)
+***** NeonReels.Tests.SlotGameModelTests.TwoOfAKindIsNotAWin_AnyPosition
+
+Tests run: 56, Errors: 0, Failures: 0, Inconclusive: 0, Time: 0.0675364 seconds
+  Not run: 0, Invalid: 0, Ignored: 0, Skipped: 0
+

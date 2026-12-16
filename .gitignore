@@ -1,0 +1,47 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.vs/
+.idea/
+.vscode/
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+
+# Unity licence / credentials - NEVER commit these
+*.ulf
+*.alf
+Unity_lic.ulf
+.env
+.env.*
+*.pem
+*.key
+secrets.*
+
+# Local test output (curated copies live in docs/test-results)
+TestResults/
+artifacts/
+__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
