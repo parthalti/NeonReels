@@ -102,6 +102,19 @@ namespace NeonReels.Tests
         }
 
         [Test]
+        public void EachReelPersistsItsIntendedInitialSymbol()
+        {
+            string[] names = { NeonReelsSceneBuilder.Names.Reel1, NeonReelsSceneBuilder.Names.Reel2, NeonReelsSceneBuilder.Names.Reel3 };
+            SlotSymbol[] expected = { SlotSymbol.Seven, SlotSymbol.Cherries, SlotSymbol.Bell };
+            for (int i = 0; i < names.Length; i++)
+            {
+                var reel = GameObject.Find(names[i]).GetComponent<ReelView>();
+                var so = new SerializedObject(reel);
+                Assert.AreEqual((int)expected[i], so.FindProperty("initialSymbol").enumValueIndex, names[i]);
+            }
+        }
+
+        [Test]
         public void EachReelHasFourSymbolSpritesInEnumOrder()
         {
             string[] expected = { "slot-symbol1", "slot-symbol2", "slot-symbol3", "slot-symbol4" };
