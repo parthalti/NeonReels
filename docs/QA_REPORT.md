@@ -35,6 +35,7 @@ The layout previews are PIL composites, **not screenshots of the running game**.
 | 11 | Score showed the post-payout balance only at the end; insufficient-points message was unreachable from the UI (button just disabled) | Weak feedback | Cost shown immediately; lever click on 0 points shows "NOT ENOUGH POINTS"; New Game button pulses |
 | 12 | Texture import only configured when the builder menu ran; no mipmap/compression/mesh settings | Blurry or compressed UI art possible | `ConfigureArt()` sets Sprite, no mipmaps, uncompressed, FullRect, clamp, gamma; asserted by a test |
 | 13 | CI ran only EditMode and had no build job; no batch build entry points | Nothing to produce a build | New CI with logic job (no licence) + licensed Unity job (EditMode, PlayMode, WebGL); `NeonReelsBuild` with GameCI-compatible `-customBuildPath` |
+| 14 | Reel initial symbols were assigned to a non-serialized runtime field during scene generation, so the intended per-reel startup state was not guaranteed after reopening the scene | Initial reel symbols could be reset during component startup | Added a serialized `initialSymbol` field, set it in the scene builder, and added an EditMode regression test for Seven / Cherries / Bell |
 
 Verified-correct as inherited: the reel window coordinates in the original builder (-125/5/135) were right; symbol order
 (7, cherries, bell, BAR) matches the enum.
@@ -55,9 +56,10 @@ available mid-spin, and required Unity version - because those numbers are inher
 5. Console logs / warnings in Unity: none inspected.
 6. Real screenshots of the running game and of Test Runner results: **none exist**.
 7. WebGL or standalone build: **not produced**, nothing launched.
-8. CI workflow never ran on GitHub; GameCI image availability for `2022.3.62f1` and licence activation not confirmed.
+8. GitHub Actions was run once. The 56 pure-C# tests and stub type-check passed; the artwork job failed because `python3 -I` hid pip-installed packages from Python's isolated mode. The workflow was corrected to run the verifier without `-I`; a rerun of the corrected workflow is still required. The Unity test/build steps were skipped because no Unity licence secrets are configured. GameCI image availability for `2022.3.62f1` and licence activation are not confirmed.
 9. The project was subsequently pushed successfully to the public repository `https://github.com/parthalti/NeonReels` on the `main` branch. The initial local QA preparation did not include this publishing step.
 10. Generated `.meta` files do not exist yet (Unity creates them on first open); the scene is generated, not committed.
+11. Follow-up review added a regression test for the serialized initial reel symbols. That new Unity-only test has not been run in the Unity Test Runner; the stub checker was extended to include the serialized enum property used by the test.
 
 ## 5. Things most likely to need a tweak on the first Unity open
 * Exact asmdef reference to uGUI (`UnityEngine.UI`) - standard, but unverified here.
