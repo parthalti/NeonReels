@@ -126,8 +126,8 @@ namespace NeonReels.EditorTools
                 var so = new SerializedObject(view);
                 SetObjectArray(so.FindProperty("cells"), cells);
                 SetObjectArray(so.FindProperty("symbolSprites"), symbols);
+                so.FindProperty("initialSymbol").enumValueIndex = (int)initial[i];
                 so.ApplyModifiedPropertiesWithoutUndo();
-                view.ShowSymbol(initial[i]);
                 reelViews[i] = view;
             }
 
