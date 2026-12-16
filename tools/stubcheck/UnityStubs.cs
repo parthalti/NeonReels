@@ -87,7 +87,7 @@ namespace UnityEngine.UI {
 }
 namespace UnityEditor {
     public class MenuItem : Attribute { public MenuItem(string s) { } }
-    public class SerializedProperty { public int arraySize; public UnityEngine.Object objectReferenceValue; public SerializedProperty GetArrayElementAtIndex(int i) { return null; } }
+    public class SerializedProperty { public int arraySize; public int enumValueIndex; public UnityEngine.Object objectReferenceValue; public SerializedProperty GetArrayElementAtIndex(int i) { return null; } }
     public class SerializedObject { public SerializedObject(UnityEngine.Object o) { } public SerializedProperty FindProperty(string n) { return null; } public void ApplyModifiedPropertiesWithoutUndo() { } }
     public class AssetImporter : UnityEngine.Object { public static AssetImporter GetAtPath(string p) { return null; } }
     public enum TextureImporterType { Sprite } public enum SpriteImportMode { Single } public enum TextureImporterCompression { Uncompressed } public enum SpriteMeshType { FullRect } public enum SpriteAlignment { Center }
