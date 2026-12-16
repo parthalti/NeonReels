@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Re-measures the supplied artwork and checks Assets/NeonReels/Scripts/NeonReelsLayout.cs against it.
-Usage: python3 -I tools/verify_art_layout.py   (needs Pillow, numpy, scipy)"""
+Usage: python3 tools/verify_art_layout.py   (needs Pillow, numpy, scipy)"""
 import re, sys, pathlib
 import numpy as np
 from PIL import Image
