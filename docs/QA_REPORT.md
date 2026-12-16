@@ -8,7 +8,7 @@ allow-list, and a Unity licence activation would be needed anyway). Nothing belo
 
 | Check | Tool | Result | Evidence |
 |---|---|---|---|
-| Game rules, payouts (all 4 symbols), all 64 outcomes, score deduction, insufficient points (0/5/9/10), exception safety, reset, 200 simulated games, reel-strip maths, layout constants, canvas-scaler fit rule | Mono `mcs` 6.8 + **real NUnit 2.6.3** | **56 run, 0 failed** | `docs/test-results/logic-test-results.xml`, `logic-test-console.txt` |
+| Game rules, payouts (all 4 symbols), all 64 outcomes, score deduction, insufficient points (0/5/9/10), exception safety, reset, 200 simulated games, reel-strip maths, layout constants, canvas-scaler fit rule | Mono `mcs` 6.8 + **NUnit 2.6.4.0 runtime** (Debian NUnit package) | **56 run, 0 failed** | `docs/test-results/logic-test-results.xml`, `logic-test-console.txt` |
 | Art coordinates in `NeonReelsLayout.cs` vs the PNGs (3 windows, lever, symbols, reel-strip art) | `tools/verify_art_layout.py` | **25/25 pass** | `docs/test-results/art-layout-verification.txt` |
 | Unity-facing code (runtime, Editor scripts, EditMode + PlayMode tests) type-checked against **hand-written API stubs** | `mcs` + `tools/stubcheck` | passes | `docs/test-results/stub-typecheck.txt` |
 | Layout preview of the real art at the builder's coordinates | `tools/render_layout_preview.py` (PIL) | rendered, inspected by eye | `docs/images/layout-preview-*.png` |
