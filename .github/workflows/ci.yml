@@ -88,7 +88,7 @@ jobs:
           buildMethod: NeonReels.EditorTools.NeonReelsBuild.BuildWebGL
           buildsPath: build
       - uses: actions/upload-artifact@v4
-        if: steps.lic.outputs.present == 'true'
+        if: always()
         with:
           name: NeonReels-WebGL
           path: build/WebGL
