@@ -23,7 +23,7 @@ jobs:
       - name: Verify art layout constants
         run: |
           python3 -m pip install --quiet pillow numpy scipy
-          python3 -I tools/verify_art_layout.py
+          python3 tools/verify_art_layout.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
