@@ -25,6 +25,8 @@ Symbols are drawn uniformly, so a win has probability 4/64 and the theoretical r
 (see "Tuning" below). Payouts live in `SlotGameModel.cs`.
 
 ## Open and run (Unity)
+
+For the step-by-step setup, see [Setup and Run](docs/SETUP_AND_RUN.md).
 1. Install **Unity 2022.3 LTS** (project is pinned to `2022.3.62f1`; any 2022.3 LTS patch should open it).
 2. Unity Hub -> *Add project from disk* -> select this folder. First import takes a minute and generates the `.meta` files.
 3. Menu **Neon Reels -> Build Demo Scene** (generates `Assets/NeonReels/Scenes/NeonReels.unity`, sets the sprite import
