@@ -15,6 +15,7 @@ namespace NeonReels
 
         [SerializeField] private Image[] cells = new Image[5];
         [SerializeField] private Sprite[] symbolSprites = new Sprite[SlotSymbols.Count];
+        [SerializeField] private SlotSymbol initialSymbol = SlotSymbol.Seven;
         [SerializeField] private float cellHeight = NeonReelsLayout.CellHeight;
         [SerializeField, Range(0f, 1f)] private float edgeAlpha = 0.55f;
         [SerializeField] private float stopSeconds = 0.6f;
@@ -36,7 +37,7 @@ namespace NeonReels
 
         private void Awake()
         {
-            if (!initialised) ShowSymbol(SlotSymbol.Seven);
+            if (!initialised) ShowSymbol(initialSymbol);
         }
 
         /// <summary>Instantly shows <paramref name="symbol"/> on the payline, with filler above and below.</summary>
