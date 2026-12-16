@@ -56,7 +56,7 @@ available mid-spin, and required Unity version - because those numbers are inher
 6. Real screenshots of the running game and of Test Runner results: **none exist**.
 7. WebGL or standalone build: **not produced**, nothing launched.
 8. CI workflow never ran on GitHub; GameCI image availability for `2022.3.62f1` and licence activation not confirmed.
-9. No GitHub remote was created or pushed to (no credentials, not requested). The local git repository is ready to push.
+9. The project was subsequently pushed successfully to the public repository `https://github.com/parthalti/NeonReels` on the `main` branch. The initial local QA preparation did not include this publishing step.
 10. Generated `.meta` files do not exist yet (Unity creates them on first open); the scene is generated, not committed.
 
 ## 5. Things most likely to need a tweak on the first Unity open
