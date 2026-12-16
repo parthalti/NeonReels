@@ -30,11 +30,12 @@ jobs:
           name: logic-test-results
           path: TestResults/
 
-  # Real Unity jobs. They need a Unity licence supplied as repository secrets (see README).
-  # Without UNITY_LICENSE the job reports itself as skipped and does NOT claim a pass.
-  unity:
-    name: Unity EditMode + PlayMode tests and WebGL build
+  # Report whether Unity licence secrets exist; keep the actual Unity job visibly skipped without them.
+  license-check:
+    name: Check Unity licence availability
     runs-on: ubuntu-latest
+    outputs:
+      has_license: ${{ steps.lic.outputs.present }}
     steps:
       - name: Check licence secret
         id: lic
@@ -42,17 +43,22 @@ jobs:
           HAS_LICENSE: ${{ secrets.UNITY_LICENSE != '' }}
         run: |
           echo "present=$HAS_LICENSE" >> "$GITHUB_OUTPUT"
-          if [ "$HAS_LICENSE" != "true" ]; then echo "::warning::UNITY_LICENSE secret not set - Unity tests and build were SKIPPED (not passed)."; fi
+          if [ "$HAS_LICENSE" != "true" ]; then echo "::warning::UNITY_LICENSE secret not set - Unity tests and build will be SKIPPED (not passed)."; fi
+
+  # Unity tests and WebGL build only run when the licence-check job confirms a licence.
+  unity:
+    name: Unity EditMode + PlayMode tests and WebGL build
+    needs: license-check
+    if: needs.license-check.outputs.has_license == 'true'
+    runs-on: ubuntu-latest
+    steps:
       - uses: actions/checkout@v4
-        if: steps.lic.outputs.present == 'true'
       - uses: actions/cache@v4
-        if: steps.lic.outputs.present == 'true'
         with:
           path: Library
           key: Library-${{ hashFiles('Packages/manifest.json', 'ProjectSettings/ProjectVersion.txt') }}
           restore-keys: Library-
       - name: Unity tests (EditMode + PlayMode)
-        if: steps.lic.outputs.present == 'true'
         uses: game-ci/unity-test-runner@v4
         env:
           UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
@@ -65,12 +71,11 @@ jobs:
           artifactsPath: artifacts
           githubToken: ${{ secrets.GITHUB_TOKEN }}
       - uses: actions/upload-artifact@v4
-        if: always() && steps.lic.outputs.present == 'true'
+        if: always()
         with:
           name: unity-test-results
           path: artifacts
       - name: Build WebGL
-        if: steps.lic.outputs.present == 'true'
         uses: game-ci/unity-builder@v4
         env:
           UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
